@@ -28,6 +28,13 @@ return [
     |
     */
 
+
+
+    'local' => [
+    'driver' => 'local',
+    'root' => storage_path('app'),
+    'temporary' => 'C:/LaravelTemp', // Ajusta la ruta
+],
     'disks' => [
 
         'local' => [
